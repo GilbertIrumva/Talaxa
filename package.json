@@ -1,0 +1,15 @@
+{
+  "name": "talaxa-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Talaxa website: plain HTML, CSS and JavaScript",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "dev": "node scripts/serve.js public",
+    "check": "node scripts/build.js --check",
+    "build": "node scripts/build.js",
+    "test": "node --test",
+    "start": "node scripts/serve.js dist"
+  }
+}
